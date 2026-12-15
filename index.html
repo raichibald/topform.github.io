@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Topform: Readiness Score for Apple Watch</title>
+    <meta
+        name="description"
+        content="One readiness score each morning, from your Apple Watch's HRV, resting heart rate and sleep, measured against your own normal, with every point explained. No account. Health data stays on your devices."
+    />
+    <meta name="theme-color" content="#05070A" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-itunes-app" content="app-id=6846057362" />
+    <link rel="canonical" href="https://raichibald.github.io/topform.github.io/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Topform" />
+    <meta property="og:title" content="Topform: Readiness Score for Apple Watch" />
+    <meta property="og:description" content="Know when to push. Know when to rest. One readiness score each morning, measured against your own normal." />
+    <meta property="og:url" content="https://raichibald.github.io/topform.github.io/" />
+    <meta property="og:image" content="https://raichibald.github.io/topform.github.io/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Topform: know when to push, know when to rest" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preload" as="image" href="assets/shots/today.webp" type="image/webp" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+        document.documentElement.classList.add("js");
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "Topform: Readiness Score",
+            "operatingSystem": "iOS 26.0 or later, watchOS 26.0 or later",
+            "applicationCategory": "HealthApplication",
+            "description": "One readiness score each morning from your Apple Watch's HRV, resting heart rate and sleep, measured against your own normal, with every point explained.",
+            "url": "https://raichibald.github.io/topform.github.io/",
+            "downloadUrl": "https://apps.apple.com/app/id6846057362",
+            "image": "https://raichibald.github.io/topform.github.io/assets/icon-512.png",
+            "featureList": [
+                "A readiness score from 0 to 100 every morning",
+                "Every point explained: HRV, resting heart rate, sleep, breathing rate, wrist temperature and training load",
+                "Measured against your own last 60 nights",
+                "Reserve: what's left in the tank through the day",
+                "Apple Watch app, complications and widgets",
+                "Trends, insights, a weekly review and a year recap",
+                "No account; health data stays on your devices"
+            ],
+            "screenshot": [
+                "https://raichibald.github.io/topform.github.io/assets/shots/today.webp",
+                "https://raichibald.github.io/topform.github.io/assets/shots/explained.webp",
+                "https://raichibald.github.io/topform.github.io/assets/shots/reserve.webp",
+                "https://raichibald.github.io/topform.github.io/assets/shots/trends.webp",
+                "https://raichibald.github.io/topform.github.io/assets/shots/insights.webp"
+            ],
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@type": "Person", "name": "Raitis Šaripo", "url": "https://raichibald.github.io/" }
+        }
+    </script>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+        <div class="wrap bar">
+            <a class="brand" href="#top" aria-label="Topform home">
+                <img src="assets/icon-192.webp" width="36" height="36" alt="" />
+                <span>Topform</span>
+            </a>
+            <nav class="nav" aria-label="Primary">
+                <a href="#how">How it works</a>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="#support">Support</a>
+            </nav>
+            <a class="btn btn-sm" href="https://apps.apple.com/app/id6846057362">Get the app</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="chip"><span class="dot"></span>For Apple Watch · iPhone</p>
+                    <h1><span class="nb">Know when to push.</span><br /><span class="grad nb">Know when to rest.</span></h1>
+                    <p class="lead">
+                        Topform gives you one readiness score each morning, from 0 to 100, measured against your own
+                        normal. It reads last night’s HRV, resting heart rate and sleep from your Apple Watch, and shows
+                        you exactly what moved it.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-lg" href="https://apps.apple.com/app/id6846057362">
+                            Download on the App Store
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                        <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+                    </div>
+                    <ul class="trust">
+                        <li>7-day free trial</li>
+                        <li>No account</li>
+                        <li>No ads</li>
+                        <li>Health data stays on your devices</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="phone" style="--pw: 290px">
+                        <div class="screen" id="hero-screens">
+                            <img class="on" src="assets/shots/today.webp" width="659" height="1434" alt="" />
+                            <img src="assets/shots/explained.webp" width="659" height="1434" alt="" loading="lazy" />
+                            <img src="assets/shots/reserve.webp" width="659" height="1434" alt="" loading="lazy" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section" id="how">
+            <div class="wrap how-grid">
+                <div class="demo reveal" aria-hidden="true">
+                    <canvas id="demo-canvas"></canvas>
+                    <div class="demo-center">
+                        <div class="demo-score" id="demo-score">68</div>
+                        <div class="demo-caption" id="demo-caption">your normal</div>
+                    </div>
+                    <ul class="demo-rows" id="demo-rows"></ul>
+                </div>
+
+                <div class="how-copy">
+                    <p class="eyebrow">How it works</p>
+                    <h2>Your normal, plus what last night changed.</h2>
+                    <ol class="steps">
+                        <li class="reveal">
+                            <span class="num">1</span>
+                            <div>
+                                <h3>Wear your watch to bed</h3>
+                                <p>
+                                    Any Apple Watch from Series 6 on, with Sleep tracking turned on. Topform reads what
+                                    it records from the Health app. It only reads, and never writes.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="reveal">
+                            <span class="num">2</span>
+                            <div>
+                                <h3>Wake up to one number</h3>
+                                <p>
+                                    Once your sleep ends, Topform scores the night from 0 to 100, with one plain
+                                    sentence on what to do with the day.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="reveal">
+                            <span class="num">3</span>
+                            <div>
+                                <h3>See what moved it</h3>
+                                <p>
+                                    Your score starts at your normal. HRV, resting heart rate, sleep, breathing rate,
+                                    wrist temperature and recent training each add or take away points, and they
+                                    always add up to today’s score.
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bands -->
+        <section class="section alt" id="bands">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <p class="eyebrow">Four kinds of day</p>
+                    <h2>One score. One plain answer.</h2>
+                </header>
+                <div class="reveal" aria-hidden="true">
+                    <div class="scale"></div>
+                    <ul class="scale-ticks">
+                        <li style="left: 0">0</li>
+                        <li style="left: 40%">40</li>
+                        <li style="left: 60%">60</li>
+                        <li style="left: 80%">80</li>
+                        <li style="left: 100%">100</li>
+                    </ul>
+                </div>
+                <ul class="bands">
+                    <li class="band push reveal">
+                        <div class="band-head"><h3>Push</h3><span class="range">80–100</span></div>
+                        <p>A good day for a hard session.</p>
+                    </li>
+                    <li class="band steady reveal">
+                        <div class="band-head"><h3>Steady</h3><span class="range">60–79</span></div>
+                        <p>A normal training day is fine.</p>
+                    </li>
+                    <li class="band easy reveal">
+                        <div class="band-head"><h3>Easy</h3><span class="range">40–59</span></div>
+                        <p>Keep it light today: easy movement, nothing maximal.</p>
+                    </li>
+                    <li class="band rest reveal">
+                        <div class="band-head"><h3>Rest</h3><span class="range">0–39</span></div>
+                        <p>Make today a rest day. Sleep and an easy walk will do more than a workout.</p>
+                    </li>
+                </ul>
+                <p class="fine reveal">
+                    When your resting heart rate and your temperature or breathing rate are both higher than usual,
+                    Topform adds a “Taking it easy” row and suggests keeping the day light, whatever the score.
+                </p>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section" id="features">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <p class="eyebrow">Features</p>
+                    <h2>Readiness you can check, not just trust.</h2>
+                </header>
+                <div class="cards">
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 6h10M4 12h7M4 18h12" />
+                                <path d="M18 4v4M16 6h4M17 12h4" />
+                            </svg>
+                        </span>
+                        <h3>Every point explained</h3>
+                        <p>
+                            Each signal shows how many points it added or took away. Tap one to see last night’s value
+                            next to your usual range.
+                        </p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21a8 8 0 0 1 16 0" />
+                            </svg>
+                        </span>
+                        <h3>Measured against you</h3>
+                        <p>
+                            Last night is compared with your own last 60 nights, never with anyone else’s. Already
+                            sleep with your watch? Your first score is usually ready within a minute.
+                        </p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="8" />
+                                <path d="M12 4a8 8 0 0 1 7.4 11" />
+                                <circle cx="19.4" cy="15" r="1" />
+                            </svg>
+                        </span>
+                        <h3>Reserve, through the day</h3>
+                        <p>
+                            What’s left in the tank. Reserve starts from your morning score, runs down as you move and
+                            stay awake, and gets some back from naps and calm stretches.
+                        </p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+                            </svg>
+                        </span>
+                        <h3>Trends and insights</h3>
+                        <p>
+                            7, 30 and 90 days of your score, HRV, resting heart rate, sleep and load, with your normal
+                            range shaded, plus patterns found in your own nights.
+                        </p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="4" y="5" width="16" height="15" rx="3" />
+                                <path d="M4 10h16M9 3v4M15 3v4" />
+                            </svg>
+                        </span>
+                        <h3>Your week, your year</h3>
+                        <p>
+                            Every Sunday, a look back at your week: the average, your best morning and one takeaway.
+                            And a year recap of your nights, best morning and longest streak.
+                        </p>
+                    </article>
+                    <article class="card reveal">
+                        <span class="ico">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" />
+                            </svg>
+                        </span>
+                        <h3>Made for real life</h3>
+                        <p>
+                            Work nights? Your day starts when you wake. Choose which signals count, and if one is
+                            missing, the others carry the score and Topform says what was missing.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screens -->
+        <section class="section alt" id="screens">
+            <div class="wrap">
+                <header class="section-head reveal">
+                    <p class="eyebrow">Screens</p>
+                    <h2>Made to be read before you get up.</h2>
+                </header>
+            </div>
+            <div class="gallery">
+                <div class="gallery-track" tabindex="0" aria-label="App screenshots">
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/today.webp" width="659" height="1434" alt="Today screen with a score of 90 on a glowing contour hill, the band scale at Push and the advice: a good day for a hard session" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>Today</strong>Your score, your band and what to do with the day.</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/explained.webp" width="659" height="1434" alt="The week's scores as bars, each signal compared with your normal, and the rows that moved the score from 68 to 90" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>What moved it</strong>Each signal against your normal, in points that add up.</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/reserve.webp" width="659" height="1434" alt="Reserve at 56, Some left, with a chart of the day so far, a projection to bedtime and what moved it" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>Reserve</strong>What’s left in the tank, and where you’ll end the day.</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/trends.webp" width="659" height="1434" alt="Trends over 30 days with a 69 average, daily score bars and the best and lowest mornings" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>Trends</strong>7, 30 and 90 days, with your best and lowest mornings.</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/insights.webp" width="659" height="1434" alt="Insights with a year recap card, 10 good mornings in a row, and Mondays start lower" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>Insights</strong>Patterns from your own nights, like Mondays starting lower.</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="phone" style="--pw: 250px">
+                            <div class="screen">
+                                <img src="assets/shots/recap.webp" width="659" height="1434" alt="Year recap card: your 2026 type is The Comeback" loading="lazy" />
+                            </div>
+                        </div>
+                        <figcaption><strong>Your year</strong>Nights, best morning, longest streak and your type.</figcaption>
+                    </figure>
+                </div>
+                <div class="wrap gallery-ctrl">
+                    <button class="arrow" type="button" id="g-prev" aria-label="Previous screens">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+                    </button>
+                    <button class="arrow" type="button" id="g-next" aria-label="Next screens">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apple Watch -->
+        <section class="section" id="watch">
+            <div class="wrap wrist">
+                <div class="wrist-visual reveal">
+                    <div class="watch">
+                        <div class="screen">
+                            <img src="assets/watch/contributors.webp" width="416" height="496" alt="Watch screen listing what moved the score: HRV +16, resting heart rate +3, load +2, sleep +1" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="watch">
+                        <div class="screen">
+                            <img src="assets/watch/score.webp" width="416" height="496" alt="Watch screen with a score of 90, Push: a good day for a hard session" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="watch">
+                        <div class="screen">
+                            <img src="assets/watch/week.webp" width="416" height="496" alt="Watch screen with this week's scores as bars" loading="lazy" />
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <p class="eyebrow">Apple Watch</p>
+                    <h2>Your score on your wrist.</h2>
+                    <p class="lead">
+                        Check your score before you get out of bed. The watch app shows the signals behind it, your
+                        Reserve through the day and your week at a glance.
+                    </p>
+                    <ul class="ticks">
+                        <li><span><strong>Complications</strong> for your score and Reserve on any watch face</span></li>
+                        <li><span><strong>Widgets</strong> for the Home Screen, Lock Screen and StandBy</span></li>
+                        <li><span><strong>One morning notification</strong> with your score, if you want it</span></li>
+                        <li><span><strong>A Sunday review</strong> of your week, waiting in Insights</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy -->
+        <section class="section alt" id="privacy">
+            <div class="wrap privacy">
+                <div class="reveal">
+                    <span class="ico lg">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="5" y="11" width="14" height="9" rx="2" />
+                            <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+                        </svg>
+                    </span>
+                    <h2>Your health data stays on your devices.</h2>
+                    <p class="lead">
+                        Topform reads from the Health app and works everything out on your iPhone and Apple Watch.
+                        There’s no account, no server and no cloud sync. Anonymous usage counts and crash reports help
+                        fix problems, and never include a health value.
+                    </p>
+                    <p><a class="text-link" href="privacy-policy.html">Read the privacy policy →</a></p>
+                </div>
+                <ul class="checks reveal">
+                    <li><strong>No account</strong> to create or remember</li>
+                    <li><strong>Reads only</strong>: Topform never writes to Health</li>
+                    <li><strong>No ads</strong> and no tracking across other apps</li>
+                    <li><strong>One switch</strong> in Settings turns off usage counts and crash reports</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- What you need -->
+        <section class="section" id="devices">
+            <div class="wrap narrow">
+                <header class="section-head center reveal">
+                    <p class="eyebrow">What you need</p>
+                    <h2>Works with the Apple Watch you already own.</h2>
+                </header>
+                <ul class="pills reveal">
+                    <li>Apple Watch Series 6 or later</li>
+                    <li>Apple Watch SE (2nd generation) or later</li>
+                    <li>Any Apple Watch Ultra</li>
+                    <li>watchOS 26 or later</li>
+                    <li>iPhone with iOS 26 or later</li>
+                </ul>
+                <p class="fine center reveal">
+                    Wear your watch to sleep with Sleep tracking on. Wrist temperature counts only on watches that
+                    record it; on other watches, your score comes from the remaining signals. New to sleeping with a
+                    watch? Topform learns your normal in about a week and shows you its progress.
+                </p>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="section alt" id="pricing">
+            <div class="wrap">
+                <header class="section-head center reveal">
+                    <p class="eyebrow">Pricing</p>
+                    <h2>One subscription. Everything included.</h2>
+                </header>
+                <div class="plans">
+                    <article class="plan pro reveal">
+                        <span class="badge">Free trial</span>
+                        <h3>Annual</h3>
+                        <p class="price">$29.99<small>a year</small></p>
+                        <p class="plan-sub">Starts with a 7-day free trial for new subscribers.</p>
+                    </article>
+                    <article class="plan reveal">
+                        <h3>Monthly</h3>
+                        <p class="price">$5.99<small>a month</small></p>
+                        <p class="plan-sub">No trial. Cancel any time.</p>
+                    </article>
+                </div>
+                <div class="included reveal">
+                    <h3>Both plans unlock everything, on iPhone and Apple Watch</h3>
+                    <ul class="ticks">
+                        <li>Your score every morning, with every point explained</li>
+                        <li>Reserve, through the day</li>
+                        <li>The Apple Watch app and complications</li>
+                        <li>Home Screen, Lock Screen and StandBy widgets</li>
+                        <li>Trends, insights and the weekly review</li>
+                        <li>Your full year recap</li>
+                    </ul>
+                </div>
+                <p class="fine center">
+                    US prices. Prices in other countries are shown in the app before you subscribe. Payment is charged
+                    to your Apple Account when you confirm the purchase, or when the free trial ends. Subscriptions
+                    renew automatically unless cancelled at least 24 hours before the end of the current period. Manage
+                    or cancel any time in Settings → your name → Subscriptions. Want to look around first? Topform’s
+                    Settings → Explore with sample data opens the whole app on a sample week.
+                    <a class="text-link" href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="wrap narrow">
+                <header class="section-head center reveal">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Good questions.</h2>
+                </header>
+                <div class="faq reveal">
+                    <details>
+                        <summary>Do I need to wear my watch to sleep?</summary>
+                        <p>Yes. Your score comes from what your watch records overnight. To get one every morning:</p>
+                        <ul>
+                            <li>Wear it to bed, snug enough to stay in contact with your skin all night.</li>
+                            <li>
+                                Turn on Sleep tracking: in the Health app, go to Browse → Sleep and set up a Sleep
+                                Schedule, then check that sleep tracking with Apple Watch is on in the Watch app →
+                                Sleep.
+                            </li>
+                            <li>Charge before bed, so the battery lasts until you wake.</li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>Why don’t I have a score yet?</summary>
+                        <p>It’s usually one of these:</p>
+                        <ul>
+                            <li>
+                                <strong>Learning your normal.</strong> Topform needs 7 nights of data to know what’s
+                                normal for you, and shows how far along it is. If you already sleep with your watch,
+                                it uses the history in the Health app and you skip this.
+                            </li>
+                            <li>
+                                <strong>Waiting for last night’s data.</strong> Your watch passes last night’s data to
+                                your iPhone after you wake, which can take a few minutes and sometimes up to an hour.
+                                Keep your iPhone nearby with Bluetooth on.
+                            </li>
+                            <li>
+                                <strong>Not enough data this morning.</strong> The watch recorded only part of the
+                                night, usually because it was off your wrist, loose or out of charge.
+                            </li>
+                            <li><strong>No Health access.</strong> See the next question.</li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>How do I give Topform access to Health?</summary>
+                        <p>
+                            During setup, tap Connect Health, turn on all the categories and tap Allow. If iOS asks how
+                            much history to share, choose All Recorded Data: Topform builds your normal from your last
+                            60 nights, so your first score can be ready today.
+                        </p>
+                        <p>
+                            To change it later, open the Health app, tap your picture, then Apps → Topform, and turn on
+                            all categories. Then open Topform and pull down on Today to refresh.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Why did my score move?</summary>
+                        <p>
+                            Your score starts at your normal, a typical morning for you. Each signal then adds or takes
+                            away points depending on how last night compared with your own last 60 nights, and Today
+                            shows every one of them, for example “HRV +11, Sleep −7”. Common reasons for a drop: a short
+                            or broken night, a hard training block, a late night, travel across time zones, or an
+                            evening that kept your heart rate up.
+                        </p>
+                        <p>
+                            A score can change by a few points in the morning if more of last night’s data arrives
+                            from your watch. Settings → How your score works explains the full method.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>What is Reserve?</summary>
+                        <p>
+                            Reserve is what’s left in the tank as the day goes on. It starts from your morning score,
+                            runs down as you’re awake and active, and gets some back from naps, mindful minutes and
+                            calm, still stretches. Today shows where it is now and where you’re likely to end the day.
+                            Like your score, it’s an estimate for planning your day, not a measurement.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Why is my watch showing a different score from my iPhone?</summary>
+                        <p>
+                            Each device works out the score from the data it has. If one of them hasn’t received all
+                            of last night’s data yet, they can differ for a few minutes, and agree once both have it.
+                            If your watch says to open Topform on your iPhone, do that once so it can send your normal
+                            ranges to the watch.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>I work nights. Does Topform work for me?</summary>
+                        <p>
+                            Yes. In Topform, go to Settings and turn on I work nights. Your day then starts when you
+                            wake from your main sleep, whenever that is.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Does my health data leave my phone?</summary>
+                        <p>
+                            No. Topform reads and scores your data on your iPhone and Apple Watch, and nothing
+                            health-related is sent to us or anyone else. There’s no account and no cloud sync. The
+                            <a class="text-link" href="privacy-policy.html">privacy policy</a> has the details.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Is Topform medical advice?</summary>
+                        <p>
+                            No. Topform is for general wellness and fitness. Your score is an estimate built from what
+                            your devices record, and it can be off, for example when data is missing or your watch was
+                            loose. If you have a question about your health, talk to a doctor.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>How do I cancel?</summary>
+                        <p>
+                            Open the Settings app on your iPhone, tap your name, then Subscriptions → Topform → Cancel
+                            Subscription. You can also get there from Topform’s Settings → Manage subscription. Cancel
+                            at least 24 hours before your trial or current period ends to avoid the next charge.
+                            Deleting the app doesn’t cancel a subscription. Apple handles refunds at
+                            <a class="text-link" href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>I subscribed but Topform is locked. How do I restore?</summary>
+                        <p>
+                            Tap Restore purchases in Topform’s Settings, or Restore Purchases on the subscription
+                            screen, signed in with the Apple Account you subscribed with. Your watch picks up the
+                            subscription the next time you open Topform on your iPhone.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support -->
+        <section class="section alt" id="support">
+            <div class="wrap narrow center reveal">
+                <p class="eyebrow">Support</p>
+                <h2>Questions, bugs, ideas?</h2>
+                <p class="lead">
+                    Topform is made by one person, and every email gets read. Include your iPhone model, iOS version and
+                    Topform version (it’s at the bottom of Topform’s Settings). We don’t need your health data to help.
+                    You can also ask to access or delete any personal data.
+                </p>
+                <p class="support-cta">
+                    <a class="btn btn-lg" href="#support" data-mail>Email support</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final">
+            <div class="wrap center reveal">
+                <img src="assets/icon-192.webp" width="88" height="88" alt="Topform app icon" class="final-icon" loading="lazy" />
+                <h2>Know when to push.<br /><span class="grad">Know when to rest.</span></h2>
+                <p>
+                    <a class="btn btn-lg" href="https://apps.apple.com/app/id6846057362">
+                        Download on the App Store
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap foot-grid">
+            <div>
+                <a class="brand" href="#top">
+                    <img src="assets/icon-192.webp" width="28" height="28" alt="" />
+                    <span>Topform</span>
+                </a>
+                <p class="fine">© 2026 Raitis Šaripo. This page uses no cookies, analytics or trackers.</p>
+            </div>
+            <nav class="foot-links" aria-label="Legal and support">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="#support">Support</a>
+                <a href="https://raichibald.github.io/">More apps by Raitis Šaripo</a>
+            </nav>
+        </div>
+        <div class="wrap">
+            <p class="legal">
+                Topform is for general wellness and fitness. It is not medical advice. Consult a doctor before starting
+                or changing an exercise routine. Apple, Apple Watch, iPhone, Apple Health and App Store are trademarks of
+                Apple Inc., registered in the U.S. and other countries. Topform is not endorsed by or affiliated with
+                Apple Inc.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
